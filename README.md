@@ -1,11 +1,6 @@
 <div align="center">
 
-<table>
-<tr>
-<td align="center" valign="middle"><img src="assets/logo-arpa-puglia.png" alt="ARPA Puglia" height="110"></td>
-<td align="center" valign="middle"><img src="assets/logo-snpa.png" alt="SNPA - Sistema Nazionale per la Protezione dell'Ambiente" height="90"></td>
-</tr>
-</table>
+<img src="assets/loghi-arpa-snpa.png" alt="ARPA Puglia e SNPA - Sistema Nazionale per la Protezione dell'Ambiente" width="420">
 
 # egov-manualistica
 
