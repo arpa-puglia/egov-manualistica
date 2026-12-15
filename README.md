@@ -36,7 +36,9 @@ Ogni servizio ha la propria scheda e i propri manuali. L'elenco cresce man mano 
 
 ### CET – Catasto delle Emissioni Territoriali
 
-Servizio pubblico di ARPA Puglia per la **comunicazione e la consultazione delle emissioni in atmosfera** sul territorio regionale. Le aziende con emissioni autorizzate vi registrano i propri dati attraverso un portale web dedicato.
+Servizio pubblico di ARPA Puglia per la **comunicazione e la consultazione delle emissioni in atmosfera** sul territorio regionale. Le aziende con emissioni autorizzate vi registrano i propri dati attraverso il portale web dedicato.
+
+**Accesso per le imprese:** [egov.arpa.puglia.it](https://egov.arpa.puglia.it/)
 
 | Manuale | Destinatari | Versione | Data | Scarica |
 |---|---|---|---|---|
