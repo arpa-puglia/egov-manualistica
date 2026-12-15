@@ -15,7 +15,7 @@
 ![Servizi](https://img.shields.io/badge/servizi-1-2e8b57)
 ![Formato](https://img.shields.io/badge/formato-PDF-8c1c3a)
 
-[Servizi](#indice-dei-servizi) · [Licenza](#licenza-e-riuso) · [Informazioni legali](INFORMAZIONI_LEGALI.md) · [Segnalazioni](#segnalazioni) · [Contatti](#contatti)
+[Servizi](#indice-dei-servizi) · [Informazioni legali](INFORMAZIONI_LEGALI.md) · [Licenza](LICENSE) · [Segnalazioni](SECURITY.md) · [Contatti](#contatti)
 
 </div>
 
@@ -52,29 +52,6 @@ Scheda completa del documento, con impronta SHA-256 per verificarne l'integrità
 <sub>[Torna all'indice](#indice-dei-servizi)</sub>
 
 ---
-
-## Licenza e riuso
-
-I documenti sono rilasciati con licenza **[Creative Commons Attribuzione - Non commerciale 4.0 Internazionale (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.it)**, in coerenza con le [note legali del sito istituzionale](https://www.arpa.puglia.it/pagina563_note-legali.html).
-
-| Puoi | A condizione di |
-|---|---|
-| Consultare, copiare, adattare e ridistribuire i manuali, gratuitamente e **senza fini commerciali** | Citare **ARPA Puglia** come fonte, indicare le eventuali modifiche e fornire il collegamento alla licenza |
-
-- Il testo completo è nel file [LICENSE](LICENSE); la citazione suggerita è in [CITATION.cff](CITATION.cff).
-- **Restano esclusi** i marchi e i loghi di ARPA Puglia, di SNPA e di terzi.
-- I manuali hanno **valore informativo** e non sostituiscono la normativa né i provvedimenti ufficiali. Vedi le [informazioni legali](INFORMAZIONI_LEGALI.md).
-
-## Protezione dei dati e accessibilità
-
-- I documenti non contengono dati personali né credenziali: le schermate usano **dati di prova**.
-- Il repository non raccoglie dati dei visitatori oltre a quanto registrato dalla piattaforma che lo ospita.
-- ARPA Puglia persegue l'accessibilità dei propri contenuti digitali: è possibile richiedere una versione accessibile dei documenti. Dettagli in [INFORMAZIONI_LEGALI.md](INFORMAZIONI_LEGALI.md#5-accessibilità).
-
-## Segnalazioni
-
-- **Errori nei contenuti o richieste di aggiornamento:** apri una segnalazione (*Issue*) in questo repository.
-- **Dati riservati, personali o credenziali trovati in un documento:** **non usare le segnalazioni pubbliche**, segui le istruzioni in [SECURITY.md](SECURITY.md).
 
 ## Come è organizzato
 
