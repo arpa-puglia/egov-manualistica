@@ -14,15 +14,12 @@
 ![Licenza](https://img.shields.io/badge/licenza-CC%20BY--NC%204.0-1d5fa6)
 ![Servizi](https://img.shields.io/badge/servizi-1-2e8b57)
 ![Formato](https://img.shields.io/badge/formato-PDF-8c1c3a)
-![Stato](https://img.shields.io/badge/stato-in%20approvazione-c98a00)
 
 [Servizi](#indice-dei-servizi) · [Licenza](#licenza-e-riuso) · [Informazioni legali](INFORMAZIONI_LEGALI.md) · [Segnalazioni](#segnalazioni) · [Contatti](#contatti)
 
 </div>
 
 ---
-
-> **Stato della pubblicazione: in approvazione.** Il repository è in fase di verifica interna: prima della pubblicazione sono richiesti il nulla osta dell'Agenzia e il controllo di accessibilità dei documenti.
 
 ## Di cosa si tratta
 
@@ -72,7 +69,7 @@ I documenti sono rilasciati con licenza **[Creative Commons Attribuzione - Non c
 
 - I documenti non contengono dati personali né credenziali: le schermate usano **dati di prova**.
 - Il repository non raccoglie dati dei visitatori oltre a quanto registrato dalla piattaforma che lo ospita.
-- ARPA Puglia persegue l'accessibilità dei propri contenuti digitali: per ogni documento è indicato l'esito delle verifiche ed è possibile richiedere una versione accessibile. Dettagli in [INFORMAZIONI_LEGALI.md](INFORMAZIONI_LEGALI.md#5-accessibilità).
+- ARPA Puglia persegue l'accessibilità dei propri contenuti digitali: è possibile richiedere una versione accessibile dei documenti. Dettagli in [INFORMAZIONI_LEGALI.md](INFORMAZIONI_LEGALI.md#5-accessibilità).
 
 ## Segnalazioni
 

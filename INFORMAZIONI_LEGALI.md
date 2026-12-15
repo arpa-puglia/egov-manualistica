@@ -54,12 +54,6 @@ Se rilevi dati personali o riservati in un documento, segui le istruzioni in [SE
 
 ARPA Puglia pubblica la propria [dichiarazione di accessibilità](https://form.agid.gov.it/view/e8dad1f0-986c-11f0-b6ec-637fa84d45ba) e mette a disposizione il [meccanismo di feedback](https://trasparenza.arpa.puglia.it/contenuto11682_meccanismo-di-feedback-accessibilit_771.html) previsto dalla direttiva (UE) 2016/2102, con cui è possibile segnalare contenuti non accessibili o richiedere una versione accessibile.
 
-I documenti di questo repository sono in PDF. Esito per documento:
-
-| Documento | Verifica di accessibilità del PDF |
-|---|---|
-| CET – Manuale utente, Profilo Azienda v1.0 | **Non conforme** alla verifica tecnica del 15/12/2026: PDF senza tag, lingua non dichiarata, senza segnalibri, collegamenti e testo alternativo. Dettaglio e interventi in [manuali/cet](manuali/cet/README.md) |
-
 La dichiarazione di accessibilità del sito istituzionale non riguarda i singoli PDF di questo repository. Per richiedere una versione accessibile di un documento, usa il meccanismo di feedback indicato sopra o i recapiti dell'URP.
 
 ## 6. Limitazione di responsabilità
