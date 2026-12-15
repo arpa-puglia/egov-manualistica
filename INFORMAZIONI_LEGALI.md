@@ -37,7 +37,7 @@ I documenti sono pubblicati in PDF. L'Agenzia persegue l'accessibilità dei cont
 
 | Documento | Verifica di accessibilità del PDF |
 |---|---|
-| CET – Manuale utente, Profilo Azienda v1.0 | **DA VERIFICARE** (struttura dei titoli, testo alternativo delle immagini, lingua, contrasto) |
+| CET – Manuale utente, Profilo Azienda v1.0 | **Non conforme** alla verifica tecnica del 15/12/2026: PDF senza tag, lingua non dichiarata, senza segnalibri, collegamenti e testo alternativo. Dettaglio e interventi in [manuali/cet](manuali/cet/README.md) |
 
 Per richiedere una versione accessibile di un documento o segnalare un problema di accessibilità, usa i contatti indicati nel README.
 
