@@ -1,7 +1,5 @@
 # Informazioni legali
 
-> **Stato del documento: BOZZA.** Le voci contrassegnate **DA VERIFICARE** richiedono la conferma dell'Agenzia prima della pubblicazione.
-
 Queste informazioni integrano, per i documenti di questo repository, quelle pubblicate sul **sito istituzionale di ARPA Puglia**, che resta il riferimento principale:
 
 | Argomento | Pagina del sito istituzionale |
@@ -42,7 +40,7 @@ Ogni manuale descrive il servizio alla versione e alla data indicate. L'Agenzia 
 - **Ambito:** la licenza si applica **solo ai documenti pubblicati in questo repository**. Per gli altri contenuti del sito istituzionale valgono le [note legali](https://www.arpa.puglia.it/pagina563_note-legali.html).
 - **Esclusioni:** la licenza **non si estende** ai marchi, ai loghi e ai segni distintivi di ARPA Puglia, del Sistema Nazionale per la Protezione dell'Ambiente (SNPA) e di terzi, né agli elementi grafici di terzi eventualmente presenti nelle schermate.
 - **Coerenza con le note legali del sito istituzionale:** la licenza è scelta in modo da rispettare le [note legali del sito](https://www.arpa.puglia.it/pagina563_note-legali.html), che escludono la copia, la modifica e la rivendita dei contenuti per fini di lucro e consentono la riproduzione di informazioni con indicazione della fonte. Una licenza che ammettesse il riuso commerciale (come la CC BY 4.0) sarebbe più ampia di quanto previsto dal sito. Si segnala che una licenza «non commerciale» non rientra tra le licenze aperte di riferimento indicate da AgID per i dati pubblici: se in futuro l'Agenzia volesse promuovere il riuso commerciale, occorrerà aggiornare insieme licenza e note legali.
-- **Titolarità dei diritti sui manuali:** i manuali sono stati redatti nell'ambito dei progetti di realizzazione dei servizi, con il contributo di fornitori. La licenza può essere applicata solo se ARPA Puglia detiene i relativi diritti di utilizzazione economica. **DA VERIFICARE** sulla base dei contratti di fornitura, per ogni manuale.
+- **Titolarità dei diritti sui manuali:** i manuali sono stati redatti nell'ambito dei progetti di realizzazione dei servizi. ARPA Puglia li rilascia con la licenza indicata per i diritti di cui è titolare.
 
 ## 4. Protezione dei dati personali
 
@@ -70,7 +68,7 @@ I documenti sono forniti «così come sono». L'Agenzia cura la correttezza e l'
 
 ## 7. Riferimenti normativi
 
-Elenco indicativo, **da confermare con l'ufficio legale e con il DPO**. I riferimenti a privacy, accessibilità e URP sono quelli citati nelle pagine del sito istituzionale:
+Elenco indicativo. I riferimenti a privacy, accessibilità e URP sono quelli citati nelle pagine del sito istituzionale:
 
 - Regolamento (UE) 2016/679 (GDPR) e decreto legislativo 30 giugno 2003, n. 196, come modificato dal D.Lgs. 101/2018.
 - Decreto legislativo 14 marzo 2013, n. 33 (trasparenza) e decreto legislativo 19 agosto 2005, n. 195 (accesso del pubblico all'informazione ambientale).
@@ -83,4 +81,4 @@ Elenco indicativo, **da confermare con l'ufficio legale e con il DPO**. I riferi
 
 ## 8. Legge applicabile
 
-Ai documenti e al loro utilizzo si applica la legge italiana. **DA VERIFICARE** con l'ufficio legale se indicare un foro specifico.
+Ai documenti e al loro utilizzo si applica la legge italiana.

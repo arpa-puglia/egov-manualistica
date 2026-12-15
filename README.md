@@ -22,7 +22,7 @@
 
 ---
 
-> **Stato della pubblicazione: in approvazione.** Il repository è in fase di verifica interna: prima della pubblicazione sono richiesti il nulla osta dell'Agenzia, la verifica dei diritti sui documenti e il controllo di accessibilità. Le voci ancora aperte sono indicate come «DA VERIFICARE» in [INFORMAZIONI_LEGALI.md](INFORMAZIONI_LEGALI.md).
+> **Stato della pubblicazione: in approvazione.** Il repository è in fase di verifica interna: prima della pubblicazione sono richiesti il nulla osta dell'Agenzia e il controllo di accessibilità dei documenti.
 
 ## Di cosa si tratta
 

@@ -13,7 +13,6 @@ Manuali utente del servizio pubblico CET.
 | Formato e dimensione | PDF, 10.316.588 byte |
 | Impronta SHA-256 | `ac8b131e43bb6980802eda3ab14c4529b25a9c412067328c926abb832c965ffd` |
 | Licenza | CC BY-NC 4.0 |
-| Titolarità dei diritti | **DA VERIFICARE** (vedi [Informazioni legali](../../INFORMAZIONI_LEGALI.md)) |
 | Accessibilità del PDF | **Non conforme** (verifica tecnica del 15/12/2026, vedi sotto) |
 | Nulla osta alla pubblicazione | **In attesa** |
 
