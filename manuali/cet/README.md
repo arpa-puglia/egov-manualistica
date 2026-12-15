@@ -38,7 +38,7 @@ Verifica **tecnica automatica** sulla struttura del file, non un collaudo comple
 | Testo selezionabile (non scansione) | Superato | Il testo è presente come testo, con font incorporati |
 | Cifratura che impedisce la lettura assistita | Superato | Nessuna cifratura |
 
-**Causa probabile:** il PDF risulta generato da Word con l'esportazione di macOS («Quartz PDFContext»), che non produce un PDF con tag.
+**Causa probabile:** il PDF risulta generato da Word con l'esportazione di macOS (il campo Producer indica macOS), che di norma non produce un PDF con tag.
 
 **Interventi richiesti sul documento sorgente (Word):**
 1. Applicare gli stili di titolo (Titolo 1, 2, 3) e usare elenchi e tabelle reali con riga di intestazione.
