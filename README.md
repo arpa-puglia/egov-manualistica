@@ -11,7 +11,7 @@
 
 **Manuali utente dei servizi pubblici digitali di ARPA Puglia**
 
-![Licenza](https://img.shields.io/badge/licenza-CC%20BY%204.0-1d5fa6)
+![Licenza](https://img.shields.io/badge/licenza-CC%20BY--NC%204.0-1d5fa6)
 ![Servizi](https://img.shields.io/badge/servizi-1-2e8b57)
 ![Formato](https://img.shields.io/badge/formato-PDF-8c1c3a)
 ![Stato](https://img.shields.io/badge/stato-in%20approvazione-c98a00)
@@ -58,11 +58,11 @@ Scheda completa del documento, con impronta SHA-256 per verificarne l'integrità
 
 ## Licenza e riuso
 
-I documenti sono rilasciati con licenza **[Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.it)**.
+I documenti sono rilasciati con licenza **[Creative Commons Attribuzione - Non commerciale 4.0 Internazionale (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.it)**, in coerenza con le [note legali del sito istituzionale](https://www.arpa.puglia.it/pagina563_note-legali.html).
 
 | Puoi | A condizione di |
 |---|---|
-| Riusare, adattare e ridistribuire i manuali, anche per fini commerciali | Citare **ARPA Puglia** come fonte, indicare le eventuali modifiche e fornire il collegamento alla licenza |
+| Consultare, copiare, adattare e ridistribuire i manuali, gratuitamente e **senza fini commerciali** | Citare **ARPA Puglia** come fonte, indicare le eventuali modifiche e fornire il collegamento alla licenza |
 
 - Il testo completo è nel file [LICENSE](LICENSE); la citazione suggerita è in [CITATION.cff](CITATION.cff).
 - **Restano esclusi** i marchi e i loghi di ARPA Puglia, di SNPA e di terzi.
@@ -90,7 +90,7 @@ egov-manualistica/
 ├── CHANGELOG.md             registro delle modifiche ai documenti
 ├── CITATION.cff             come citare i documenti
 ├── INFORMAZIONI_LEGALI.md   titolarità, licenza, privacy, accessibilità, riferimenti normativi
-├── LICENSE                  testo completo della licenza CC BY 4.0
+├── LICENSE                  testo completo della licenza CC BY-NC 4.0
 ├── SECURITY.md              come segnalare dati riservati
 └── README.md                questa pagina
 ```
