@@ -27,7 +27,6 @@ Queste informazioni integrano, per i documenti di questo repository, quelle pubb
 | PEC | dir.generale.arpapuglia@pec.rupar.puglia.it |
 | PEC dell'URP | info.arpapuglia@pec.rupar.puglia.it |
 | Responsabile della protezione dei dati (DPO) | dpo@arpa.puglia.it |
-| Struttura responsabile dei documenti | UOS Sviluppo Informatico e Sistemi Informativi – Transizione Digitale, Open Data e I.A. |
 
 I recapiti sono quelli pubblicati sul sito istituzionale alla data di redazione e vanno verificati su di esso in caso di variazione.
 

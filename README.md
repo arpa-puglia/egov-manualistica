@@ -98,5 +98,7 @@ egov-manualistica/
 ## Contatti
 
 **ARPA Puglia** – Agenzia Regionale per la Prevenzione e la Protezione dell'Ambiente<br>
-UOS Sviluppo Informatico e Sistemi Informativi – Transizione Digitale, Open Data e I.A.<br>
-Corso Trieste, 27 · 70126 Bari · [www.arpa.puglia.it](https://www.arpa.puglia.it)
+Corso Trieste, 27 · 70126 Bari · [www.arpa.puglia.it](https://www.arpa.puglia.it)<br>
+Email: info@arpa.puglia.it · PEC: dir.generale.arpapuglia@pec.rupar.puglia.it<br>
+Per i dati personali: Responsabile della protezione dei dati, dpo@arpa.puglia.it<br>
+Altri recapiti e orari: [Ufficio Relazioni con il Pubblico](https://www.arpa.puglia.it/pagina2819_urp.html)
