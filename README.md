@@ -95,14 +95,6 @@ egov-manualistica/
 └── README.md                questa pagina
 ```
 
-## Per chi aggiorna i manuali
-
-1. Verificare la **titolarità dei diritti** sul documento e ottenere il **nulla osta** alla pubblicazione.
-2. Controllare che il manuale **non contenga** credenziali, dati personali reali o indirizzi interni, e che il PDF sia **accessibile**.
-3. Aggiungere il PDF in `manuali/<servizio>/`, con nome `ARPA Puglia-<servizio>-<titolo>_v<versione>_<AAAAMMGG>.pdf`, e aggiornare la scheda del servizio con la sua **impronta SHA-256**.
-4. Per un nuovo servizio: creare la cartella e aggiungere una sezione in «Servizi» e una riga nell'«Indice dei servizi».
-5. Registrare la modifica in [CHANGELOG.md](CHANGELOG.md) e salvare con un commit descrittivo: le versioni precedenti restano consultabili nella cronologia di Git.
-
 ## Contatti
 
 **ARPA Puglia** – Agenzia Regionale per la Prevenzione e la Protezione dell'Ambiente<br>
