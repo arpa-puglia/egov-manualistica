@@ -72,7 +72,7 @@ I documenti sono rilasciati con licenza **[Creative Commons Attribuzione 4.0 Int
 
 - I documenti non contengono dati personali né credenziali: le schermate usano **dati di prova**.
 - Il repository non raccoglie dati dei visitatori oltre a quanto registrato dalla piattaforma che lo ospita.
-- I PDF sono pubblicati nel rispetto degli obblighi di accessibilità; è possibile richiedere una versione accessibile. Dettagli in [INFORMAZIONI_LEGALI.md](INFORMAZIONI_LEGALI.md#5-accessibilità).
+- ARPA Puglia persegue l'accessibilità dei propri contenuti digitali: per ogni documento è indicato l'esito delle verifiche ed è possibile richiedere una versione accessibile. Dettagli in [INFORMAZIONI_LEGALI.md](INFORMAZIONI_LEGALI.md#5-accessibilità).
 
 ## Segnalazioni
 
