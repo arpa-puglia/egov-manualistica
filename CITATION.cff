@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Se riusi questi documenti, cita ARPA Puglia come fonte e indica le eventuali modifiche (licenza CC BY 4.0)."
+title: "egov-manualistica - Manuali utente dei servizi pubblici digitali di ARPA Puglia"
+type: dataset
+authors:
+  - name: "ARPA Puglia - Agenzia Regionale per la Prevenzione e la Protezione dell'Ambiente"
+    address: "Corso Trieste, 27"
+    city: "Bari"
+    post-code: "70126"
+    country: "IT"
+    website: "https://www.arpa.puglia.it"
+license: CC-BY-4.0
+repository-code: "https://github.com/arpapuglia-dev/egov-manualistica"
