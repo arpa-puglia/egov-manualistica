@@ -38,7 +38,9 @@ Ogni servizio ha la propria scheda e i propri manuali. L'elenco cresce man mano 
 
 Servizio pubblico di ARPA Puglia per la **comunicazione e la consultazione delle emissioni in atmosfera** sul territorio regionale. Le aziende con emissioni autorizzate vi registrano i propri dati attraverso il portale web dedicato.
 
-**Accesso per le imprese:** [egov.arpa.puglia.it](https://egov.arpa.puglia.it/)
+<a href="https://egov.arpa.puglia.it/"><img src="assets/pulsante-accesso-servizi.png" alt="Accedi ai Servizi Digitali ARPA Puglia - egov.arpa.puglia.it" width="380"></a>
+
+Accesso per le imprese: [egov.arpa.puglia.it](https://egov.arpa.puglia.it/)
 
 | Manuale | Destinatari | Versione | Data | Scarica |
 |---|---|---|---|---|
